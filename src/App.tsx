@@ -62,7 +62,7 @@ function App() {
             `Received file "${data.name}" (${data.size} bytes)`,
           ]);
 
-          // ✅ Auto-download file
+          //Auto-download file
           const a = document.createElement("a");
           a.href = url;
           a.download = data.name || `received-${Date.now()}.bin`;
@@ -164,7 +164,7 @@ function App() {
   return (
     <div style={{ padding: 20, fontFamily: "sans-serif" }}>
       <h2>
-        📡 LocalBeam React Demo{" "}
+        LocalBeam React Demo{" "}
         <span
           style={{
             color: isConnected ? "green" : "red",
